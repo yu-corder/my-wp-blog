@@ -17,7 +17,7 @@ wp-includes/
 .DS_Store
 .vscode/
 
-wp-db-data/
+wp-db-data*/
 .env
 wp-content/plugins/
 wp-content/upgrade/
